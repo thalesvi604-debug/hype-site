@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Vercel
+.vercel
+
+# Development tools
+c:/
+*.zip
+
+# OS files
+.DS_Store
+Thumbs.db

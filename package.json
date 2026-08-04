@@ -1,0 +1,14 @@
+{
+  "name": "hype-site",
+  "version": "1.0.0",
+  "description": "HYPE FEST - Festa temática de Halloween",
+  "type": "module",
+  "scripts": {
+    "build": "echo 'Static site - no build step required'",
+    "lint": "echo 'No linter configured'"
+  },
+  "dependencies": {
+    "@vercel/speed-insights": "^1.0.12"
+  },
+  "private": true
+}
